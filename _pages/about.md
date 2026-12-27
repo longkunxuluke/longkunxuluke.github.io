@@ -7,11 +7,11 @@ redirect_from:
   - /about/
   - /about.html
 ---
-## About Me *(Updated: 19-April-2026)*
+## About Me *(Updated: 20261227)*
 
 My name is Longkun Xu, people also call me Luke. 
 
-Currently I am an AI algorithm engineer at [Ecoflow](https://www.ecoflow.com/cn), working on self-evolving agents for code generation and deep research of time series algorithms for tasks in solar energy forecasting and load forecasting.
+Currently I am an AI algorithm engineer at [Ecoflow](https://www.ecoflow.com/cn), working on **self-evolving agents and RSI** for **algorithm discovery/engineering and deep research**, and its applications in developing **time series algorithms** for tasks in energy AI such as **solar energy forecasting, load forecasting, NILM, grid in & out forecasting**.
 
 Previously I worked for [Samsung Research](https://research.samsung.com/src-b) (SRC-B, with [Dr. Qiang Wang](https://scholar.google.com/citations?user=rhuzgdgAAAAJ&hl=zh-CN) on data-efficient AI4S methods including machine learning potentials and molecular generation for applications in battery/semiconductor/OLED domains) and [HEC](https://www.hec.cn/) (working on a wide range of topics including processing battery & capacitor images with computer vision techniques, smart manufacturing and optimization with PID controller & Bayesian optimization, RUL prediction of capacitor, high-throughput molecular screening and generation in electrolyte, and multi-scale multi-physics simulation).
 
@@ -25,7 +25,7 @@ ICML(2023, 2024), NeurIPS(2022, 2023) and chemistry journals including JCTC and 
 
 You can find my blog posts [here](https://longkunxuluke.github.io/year-archive/), which are some tutorials used to answer questions I have been frequently asked, feel free to let me know your comments and questions. You can contact me via longkunx@gmail.com
 
-<img src="/images/1775899568840.png" alt="WO" width="200" />
+<img src="/images/macau_running.jpg" alt="WO" width="200" />
 
 ## Peer Review Service
 
